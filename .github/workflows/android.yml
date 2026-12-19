@@ -28,7 +28,7 @@ jobs:
           gradle-version: '8.9'
 
       - name: Extract project
-        run: unzip DroidPadBridge-CloudBuild.zip -d extracted
+        run: unzip DroidPadBridge.zip -d extracted
 
       - name: Build APK
         run: |
